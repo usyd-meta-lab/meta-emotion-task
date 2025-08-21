@@ -1,4 +1,4 @@
-# Meta-Emotion Task (jsPsych)
+# Meta-Emotion Task 
 
 This repository contains an online experimental task built with [jsPsych](https://www.jspsych.org/) to study **meta-emotional processing**.  
 Participants are shown pairs of emotional images (IAPS stimuli) and asked to make judgments about which picture evokes more positive emotions, followed by evaluation and confidence ratings.
