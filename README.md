@@ -1,4 +1,4 @@
-# Meta-Emotion Task (jsPsych)
+# Meta-Emotion Task 
 
 This repository contains an online experimental task built with [jsPsych](https://www.jspsych.org/) to study **meta-emotional processing**.  
 Participants are shown pairs of emotional images (IAPS stimuli) and asked to make judgments about which picture evokes more positive emotions, followed by evaluation and confidence ratings.
@@ -37,38 +37,6 @@ meta-emotion-task/
 
 ---
 
-## ⚙️ Setup
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/meta-emotion-task.git
-   cd meta-emotion-task
-   ```
-
-2. **Add jsPsych library**  
-   Make sure you have the latest version of [jsPsych](https://www.jspsych.org/7.0/) included in your `index.html`.
-
-3. **Stimuli**  
-   - Place IAPS images into `assets/img/`.  
-   - Update `experiment.js` with the filenames of your stimuli if using a different set.
-
----
-
-## ▶️ Running the Task
-
-1. Start a simple local server (Python example):
-   ```bash
-   python3 -m http.server 8000
-   ```
-2. Open the task in your browser:
-   ```
-   http://localhost:8000/index.html
-   ```
-
-3. Follow the on-screen instructions to complete the experiment.
-
----
-
 ## ⌨️ Key Bindings
 
 - **Calibration Phase**  
@@ -104,6 +72,10 @@ Data can be downloaded from the browser or sent to a server depending on your co
 
 Developed by the **Meta Lab, University of Sydney**.  
 Licensed under the MIT License — see [LICENSE](LICENSE) for details.
+
+The task is based on the verison developed by:
+
+Lee, HH., Liu, G.KM., Chen, YC. et al. Exploring quantitative measures in metacognition of emotion. Sci Rep 14, 1990 (2024). https://doi.org/10.1038/s41598-023-49709-7
 
 ---
 
