@@ -5,36 +5,35 @@
 */
 
 
+
 const iaps = [
-  "assets/img/2442.jpg",
-  "assets/img/1661.jpg",
-  "assets/img/1740.jpg",
-  "assets/img/1942.jpg",
-  "assets/img/2005.jpg",
   "assets/img/2019.jpg",
-  "assets/img/2055.jpg",
-  "assets/img/2152.jpg",
-  "assets/img/2153.jpg",
-  "assets/img/2217.jpg",
-  "assets/img/2250.jpg",
+  "assets/img/8205.jpg",
   "assets/img/2339.jpg",
-  "assets/img/2342.jpg",
-  "assets/img/2373.jpg",
-  "assets/img/2375.2.jpg",
-  "assets/img/2510.jpg",
-  "assets/img/4100.jpg",
-  "assets/img/4532.jpg",
   "assets/img/4616.jpg",
-  "assets/img/4700.jpg"
+  "assets/img/2342.jpg",
+  "assets/img/7530.jpg",
+  "assets/img/2217.jpg",
+  "assets/img/2152.jpg",
+  "assets/img/2373.jpg",
+  "assets/img/8600.jpg",
+  "assets/img/8330.jpg",
+  "assets/img/8032.jpg",
+  "assets/img/5990.jpg",
+  "assets/img/5300.jpg",
+  "assets/img/4700.jpg",
+  "assets/img/2442.jpg",
+  "assets/img/2250.jpg",
+  "assets/img/2055.jpg",
+  "assets/img/1740.jpg",
+  "assets/img/1942.jpg"
 ];
 
 
-const iaps_practice = [
-  "assets/img/1810.jpg",
-  "assets/img/1850.jpg",
-  "assets/img/5991.jpg",
-  "assets/img/8320.jpg"
-];
+var preload = {
+    type: jsPsychPreload,
+    images: iaps
+}
 
 
 // Generate all pairwise comparisons from iaps
@@ -53,7 +52,7 @@ function makePairs(arr, ordered = true) {
 
 // Use ordered pairs by default so each image appears in both positions
 var calibration_timeline_variables = makePairs(iaps, true);
-var practice_timeline_variables = makePairs(iaps_practice, true);
+
 
 
 // Generate full set of IAPS images for evaluation
@@ -72,6 +71,29 @@ var evaluation_timeline_variables = jsPsych.randomization.factorial(full_set_ima
 
 var calibration = {
   timeline: [
+    
+    
+       // Check Fullscreen
+    {
+      timeline: [
+
+        {type: jsPsychFullscreen,
+          message: '<p>You need to be in fullscreen mode to continue the experiment! <br></br> Please click the button below to enter fullscreen mode.<br></br><p>',
+          fullscreen_mode: true,
+          on_finish: function(){
+            in_fullscreen = true;
+          }
+        }
+      ],
+      conditional_function: function(){
+        if(in_fullscreen === true){
+          return false;
+        } else {
+          return true;
+        }
+      }
+    },
+
     // Fixation
     {
       type: jsPsychHtmlKeyboardResponse,

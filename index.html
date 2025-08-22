@@ -115,19 +115,20 @@
   * (You can create separate timelines/conditions if desired.)
   */
   const condition_1_timeline = [
+  browser_check,
+  preload,
+  enter_fullscreen,
+  participant_info_paid,  // from info_sheets.js 
+  participant_info_SONA,  // from info_sheets.js
+  demographics,           // from info_sheets.js
   instructions_cali,
   calibration,
   instructions_eval,
   evaluation,
-  // browser_check,
-  // enter_fullscreen,
-  // participant_info_paid,  // from info_sheets.js 
-  // participant_info_SONA,  // from info_sheets.js
-  // demographics,           // from info_sheets.js
-  // debug,
-  // save_data,
-  // DEBRIEF_SONA,
-  // data_saved,  
+  debug,
+  save_data,
+  DEBRIEF_SONA,
+  data_saved,  
   ];
   
   
@@ -143,10 +144,10 @@
     
     // If you have different conditions, you could add them here:
     if (condition == 0) {
-      jsPsych.simulate(condition_1_timeline);
+      jsPsych.run(condition_1_timeline);
     } else {
       // Default fallback
-      jsPsych.simulate(condition_1_timeline);
+      jsPsych.run(condition_1_timeline);
     }
     
     

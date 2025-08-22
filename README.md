@@ -16,9 +16,6 @@ Participants are shown pairs of emotional images (IAPS stimuli) and asked to mak
   - Participants rate whether the emotional response to a single image is above or below the midpoint of all images.  
   - Provide a confidence rating on a 4-point Likert scale.  
 
-- **Practice Block**  
-  - Optional practice trials with a small set of images.  
-
 - **Instructions**  
   - Clear instructions are displayed before each phase.  
   - Instructions and breaks are styled consistently in dark mode (white text on black background).  
